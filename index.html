@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -257,7 +256,7 @@ section {
     background: linear-gradient(135deg, #ffffff, #e7f4ff);
 }
 
-/* CLEAN CLASSROOM */
+/* PHOTO GALLERIES */
 .clean-gallery,
 .photo-gallery {
     display: grid;
@@ -273,6 +272,51 @@ section {
     object-fit: cover;
     border-radius: 15px;
     box-shadow: 0 5px 14px rgba(16, 61, 110, .13);
+}
+
+/* CELEBRATION PHOTO CARDS */
+.celebration-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.celebration-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 16px rgba(16, 61, 110, .12);
+    transition: .3s ease;
+}
+
+.celebration-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(16, 61, 110, .18);
+}
+
+.celebration-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.celebration-caption {
+    padding: 15px;
+    text-align: center;
+}
+
+.celebration-caption h3 {
+    color: #124b85;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.celebration-caption p {
+    color: #55718e;
+    font-size: 13px;
+    line-height: 1.6;
 }
 
 /* UNIFORM */
@@ -665,7 +709,8 @@ footer p {
     }
 
     .event-grid,
-    .competition-grid {
+    .competition-grid,
+    .celebration-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
     }
@@ -675,15 +720,22 @@ footer p {
         height: 125px;
     }
 
-    .card-info {
+    .celebration-card img {
+        height: 130px;
+    }
+
+    .card-info,
+    .celebration-caption {
         padding: 12px;
     }
 
-    .card-info h3 {
+    .card-info h3,
+    .celebration-caption h3 {
         font-size: 15px;
     }
 
-    .card-info p {
+    .card-info p,
+    .celebration-caption p {
         font-size: 12px;
     }
 
@@ -760,6 +812,8 @@ footer p {
     <a href="#about">About</a>
     <a href="#why">Why PAGSCI</a>
     <a href="#events">Events</a>
+    <a href="#celebrations">Celebrations</a>
+    <a href="#teachers">Our Teachers</a>
     <a href="#uniform">Uniform</a>
     <a href="#clean">Clean Classroom</a>
     <a href="#donation">Donation Drive</a>
@@ -857,7 +911,6 @@ footer p {
             </p>
         </div>
 
-        <!-- SAPIENTIA -->
         <details class="why-value">
             <summary>
                 <div class="why-value-name">
@@ -891,7 +944,6 @@ footer p {
             </div>
         </details>
 
-        <!-- EFFICIENTIA -->
         <details class="why-value">
             <summary>
                 <div class="why-value-name">
@@ -925,7 +977,6 @@ footer p {
             </div>
         </details>
 
-        <!-- PRAESTANTIA -->
         <details class="why-value">
             <summary>
                 <div class="why-value-name">
@@ -972,18 +1023,15 @@ footer p {
 
     </div>
 </section>
-
 <!-- EVENTS -->
 <section id="events">
-    <h2 class="section-title">PAGSCI EVENTS & EXPERIENCES</h2>
-    <p class="section-subtitle">
-        From exciting activities to meaningful celebrations,
-        PAGSCI offers a variety of experiences that make every
-        school year worthwhile. Here are just some of the events
-        and activities you can look forward to as a PagScian.
-        These are only a glimpse of everything waiting for you
-        at PAGSCI!
-    </p>
+    <div class="content-box">
+        <h2 class="section-title">PAGSCI EVENTS</h2>
+        <p class="section-subtitle">
+            Every event is a new opportunity to learn, participate,
+            connect, and create unforgettable memories.
+        </p>
+    </div>
 
     <!-- SPECIAL EVENTS -->
     <div class="event-category">
@@ -991,99 +1039,75 @@ footer p {
 
         <div class="event-grid">
 
-            <button type="button" class="event-card"
-            data-title="Boy Scouts of the Philippines (BSP)"
-            data-caption="Take on the challenge. Discover your potential."
-            data-description="The Boy Scouts of the Philippines is an organization that develops young individuals through discipline, leadership, teamwork, and service. Through scouting activities, members learn practical life skills, build self-reliance, and understand the importance of being responsible citizens.
-
-Imagine learning skills that prepare you for different situations, taking part in exciting activities, working together with fellow scouts, and becoming someone others can depend on. Every challenge is an opportunity to grow, and every experience helps shape a more capable and responsible individual.
-
-Take on the challenge, discover your potential, and begin your adventure as a Boy Scout!"
-            data-images="bsp.jpeg">
+            <button class="event-card"
+                data-title="Boy Scouts of the Philippines"
+                data-caption="BSP"
+                data-description="A meaningful experience that encourages discipline, leadership, teamwork, and service."
+                data-images="bsp.jpeg">
                 <img src="bsp.jpeg" alt="BSP">
                 <div class="card-info">
-                    <h3>Boy Scouts (BSP)</h3>
-                    <p>Discover the skills, discipline, and leadership that come with being a scout.</p>
+                    <h3>BSP</h3>
+                    <p>Building character, leadership, and service.</p>
                 </div>
             </button>
 
-            <button type="button" class="event-card"
-            data-title="Girl Scouts of the Philippines (GSP)"
-            data-caption="Find your confidence. Discover your capabilities."
-            data-description="The Girl Scouts of the Philippines is an organization that empowers young girls to become confident, responsible, and compassionate individuals through leadership, teamwork, and community service. It provides opportunities to develop important life skills, build friendships, and discover the strength within themselves.
-
-Imagine being part of a group where you can learn new skills, take on exciting challenges, meet people who encourage you, and create memories that last beyond your school years. Whether you are leading an activity, helping others, or discovering something new about yourself, every experience brings you one step closer to becoming the person you aspire to be.
-
-Don't just watch others make a difference. Find your confidence, discover your capabilities, and become a Girl Scout!"
-            data-images="gsp.jpeg,gsp1.jpeg">
+            <button class="event-card"
+                data-title="Girl Scouts of the Philippines"
+                data-caption="GSP"
+                data-description="An opportunity for students to develop confidence, responsibility, leadership, and camaraderie."
+                data-images="gsp.jpeg">
                 <img src="gsp.jpeg" alt="GSP">
                 <div class="card-info">
-                    <h3>Girl Scouts (GSP)</h3>
-                    <p>Discover confidence, friendship, leadership, and the joy of helping others.</p>
+                    <h3>GSP</h3>
+                    <p>Empowering young women through leadership and service.</p>
                 </div>
             </button>
 
-            <button type="button" class="event-card"
-            data-title="STEAM Camp: Astronaut"
-            data-caption="Dream beyond the stars. Discover beyond limits."
-            data-description="STEAM Camp brings together Science, Technology, Engineering, Arts, and Mathematics through engaging activities that encourage creativity, innovation, and exploration. With an astronaut-inspired experience, students are introduced to the wonders of space while discovering how different fields of knowledge help us understand the universe.
-
-Imagine exploring the mysteries beyond our planet, taking on creative challenges, working with fellow curious minds, and experiencing the excitement of learning through discovery. The curiosity you bring to one activity might be the beginning of a lifelong passion for science and exploration.
-
-Dream beyond the stars. Your next great discovery could begin here!"
-            data-images="steam.jpeg">
-                <img src="steam.jpeg" alt="STEAM Camp">
+            <button class="event-card"
+                data-title="STEAM Camp"
+                data-caption="Dream beyond the stars. Discover beyond limits."
+                data-description="An event that encourages students to explore Science, Technology, Engineering, Arts, and Mathematics through engaging and meaningful activities."
+                data-images="steam.jpg">
+                <img src="steam.jpg" alt="STEAM Camp">
                 <div class="card-info">
-                    <h3>STEAM Camp: Astronaut</h3>
-                    <p>Explore science, creativity, and the wonders of space through exciting activities.</p>
+                    <h3>STEAM Camp</h3>
+                    <p>Dream beyond the stars. Discover beyond limits.</p>
                 </div>
             </button>
 
-            <button type="button" class="event-card"
-            data-title="Astro Night"
-            data-caption="Look beyond the ordinary."
-            data-description="Astro Night introduces students to the fascinating world of astronomy and the wonders of the universe. It provides an opportunity to explore celestial objects, appreciate the beauty of the night sky, and develop a deeper curiosity about the world beyond Earth.
-
-Imagine spending an evening discovering the mysteries of the cosmos, looking beyond the familiar sky, and learning about the countless wonders that exist beyond our planet. With every new discovery comes another question, and with every question comes another reason to keep exploring.
-
-Look beyond the ordinary and let your curiosity take you to the stars!"
-            data-images="astro.jpeg">
-                <img src="astro.jpeg" alt="Astro Night">
+            <button class="event-card"
+                data-title="Astro Night"
+                data-caption="A night of wonder and discovery."
+                data-description="A memorable experience filled with learning, discovery, and appreciation for the wonders of the universe."
+                data-images="astronight.jpeg">
+                <img src="astronight.jpeg" alt="Astro Night">
                 <div class="card-info">
                     <h3>Astro Night</h3>
-                    <p>Discover astronomy and explore the wonders waiting beyond our planet.</p>
+                    <p>A night of wonder and discovery.</p>
                 </div>
             </button>
 
-            <button type="button" class="event-card"
-            data-title="Freshies Day"
-            data-caption="Your first hello to a whole new adventure."
-            data-description="Freshies Day welcomes new students into the PAGSCI community. It gives incoming learners an opportunity to meet their classmates, become familiar with their new school environment, and begin building friendships.
-
-Imagine walking into a new school, meeting people who may become your closest friends, and experiencing the excitement of starting a new chapter. Every familiar face begins as a stranger, and every great friendship begins with a simple hello.
-
-Your PAGSCI story starts here. Come and make your first school memories with us!"
-            data-images="freshies.jpeg">
+            <button class="event-card"
+                data-title="Freshies Day"
+                data-caption="A new beginning at PAGSCI."
+                data-description="A warm welcome to new students as they begin their journey and become part of the PAGSCI community."
+                data-images="freshies.jpeg">
                 <img src="freshies.jpeg" alt="Freshies Day">
                 <div class="card-info">
                     <h3>Freshies Day</h3>
-                    <p>Meet new friends and begin your journey as part of the PAGSCI community.</p>
+                    <p>Welcoming a new generation of PagSicians.</p>
                 </div>
             </button>
 
-            <button type="button" class="event-card"
-            data-title="PAGSCI Fun Run"
-            data-caption="Every step brings us closer together."
-            data-description="The PAGSCI Fun Run brings students and members of the school community together through an enjoyable physical activity. It promotes participation, cooperation, school spirit, and the importance of staying active.
-
-Imagine joining your classmates, feeling the excitement of the event, and moving together toward a shared experience. Whether you are running, walking, or cheering for others, every step becomes a chance to participate and connect with the community.
-
-Come join the movement, share the excitement, and make every step count!"
-            data-images="funrun.jpeg">
+            <button class="event-card"
+                data-title="Fun Run"
+                data-caption="Moving together toward a healthier community."
+                data-description="A school activity that promotes physical activity, participation, and togetherness."
+                data-images="funrun.jpeg">
                 <img src="funrun.jpeg" alt="Fun Run">
                 <div class="card-info">
                     <h3>Fun Run</h3>
-                    <p>Join your school community in an activity filled with energy and togetherness.</p>
+                    <p>Promoting wellness, unity, and school spirit.</p>
                 </div>
             </button>
 
@@ -1092,135 +1116,43 @@ Come join the movement, share the excitement, and make every step count!"
 
     <!-- COMPETITIONS -->
     <div class="event-category">
-        <h3 class="category-title">COMPETITIONS & ACHIEVEMENTS</h3>
+        <h3 class="category-title">COMPETITIONS</h3>
 
         <div class="competition-grid">
 
-            <button type="button" class="competition-card"
-            data-title="National Science Quiz (NSQ)"
-            data-caption="For minds that question, discover, and dare to know more."
-            data-description="The National Science Quiz challenges students to apply their scientific knowledge, critical thinking, and problem-solving abilities. It gives young learners an opportunity to demonstrate what they know while developing confidence through academic competition.
-
-Imagine facing challenging questions, putting your knowledge to the test, and discovering just how much your curiosity can take you. Every question is an opportunity to learn, and every challenge pushes you to think beyond what you already know.
-
-Let your curiosity lead the way and see how far your knowledge can take you!"
-            data-images="nsq.jpeg">
-                <img src="nsq.jpeg" alt="NSQ">
+            <button class="competition-card"
+                data-title="Academic Competitions"
+                data-caption="Excellence through knowledge."
+                data-description="Students showcase their knowledge, critical thinking, and academic abilities through various competitions."
+                data-images="academic.jpeg">
+                <img src="academic.jpeg" alt="Academic Competitions">
                 <div class="card-info">
-                    <h3>National Science Quiz (NSQ)</h3>
-                    <p>Challenge your scientific knowledge and discover the excitement of learning.</p>
+                    <h3>Academic Competitions</h3>
+                    <p>Celebrating knowledge, skill, and excellence.</p>
                 </div>
             </button>
 
-            <button type="button" class="competition-card"
-            data-title="ASMEPPS"
-            data-caption="Every problem is a challenge worth solving."
-            data-description="ASMEPPS provides students with an opportunity to demonstrate their mathematical skills and problem-solving abilities. Through preparation and competition, learners strengthen their reasoning, accuracy, confidence, and appreciation for mathematics.
-
-Imagine putting your logical thinking to the test, working through challenging problems, and experiencing the satisfaction of finding the right solution. Each problem gives you a chance to sharpen your mind and discover what determination can accomplish.
-
-Embrace the challenge, trust your reasoning, and let your mathematical skills shine!"
-            data-images="asmepps.jpeg">
-                <img src="asmepps.jpeg" alt="ASMEPPS">
+            <button class="competition-card"
+                data-title="Sports Competitions"
+                data-caption="Strength, teamwork, and determination."
+                data-description="Through sports, students demonstrate discipline, perseverance, sportsmanship, and teamwork."
+                data-images="sports.jpeg">
+                <img src="sports.jpeg" alt="Sports Competitions">
                 <div class="card-info">
-                    <h3>ASMEPPS</h3>
-                    <p>Put your mathematical skills and problem-solving abilities to the test.</p>
+                    <h3>Sports Competitions</h3>
+                    <p>Showing determination and school pride.</p>
                 </div>
             </button>
 
-            <button type="button" class="competition-card"
-            data-title="National Schools Press Conference (NSPC)"
-            data-caption="Your words matter. Your stories deserve to be heard."
-            data-description="The National Schools Press Conference recognizes student journalists and their dedication to responsible journalism. It gives young writers, broadcasters, and other student journalists opportunities to develop their communication, reporting, writing, and critical-thinking skills.
-
-Imagine having your work represent your school, sharing stories that matter, and using your voice to inform and inspire others. Behind every article is a story waiting to be told, and behind every journalist is a perspective worth hearing.
-
-Find your voice, tell meaningful stories, and let your words make an impact!"
-            data-images="nspc.jpeg">
-                <img src="nspc.jpeg" alt="NSPC">
+            <button class="competition-card"
+                data-title="Research and Innovation"
+                data-caption="Ideas that inspire possibilities."
+                data-description="Students explore questions, develop ideas, and present their research and innovations."
+                data-images="research.jpeg">
+                <img src="research.jpeg" alt="Research and Innovation">
                 <div class="card-info">
-                    <h3>National Schools Press Conference</h3>
-                    <p>Develop your voice and discover the power of responsible journalism.</p>
-                </div>
-            </button>
-
-            <button type="button" class="competition-card"
-            data-title="International Exchanges"
-            data-caption="Different cultures. Shared knowledge. A world of possibilities."
-            data-description="International exchange experiences allow students to connect with learners from different backgrounds and cultures. These opportunities encourage communication, collaboration, cultural understanding, and the sharing of knowledge.
-
-Imagine meeting people with different experiences, discovering new perspectives, exchanging ideas, and learning about cultures beyond your own. Each connection gives you a chance to understand the world a little better and see possibilities from a different point of view.
-
-Step beyond familiar boundaries and discover how much the world has to offer!"
-            data-images="exchanges.jpeg">
-                <img src="exchanges.jpeg" alt="International Exchanges">
-                <div class="card-info">
-                    <h3>International Exchanges</h3>
-                    <p>Connect with different cultures and broaden your understanding of the world.</p>
-                </div>
-            </button>
-
-            <button type="button" class="competition-card"
-            data-title="Regional Festival of Talents (RFOT)"
-            data-caption="Let your talent take the spotlight."
-            data-description="The Regional Festival of Talents gives students a platform to showcase their abilities, creativity, and dedication. It celebrates different talents and encourages learners to express themselves, improve their skills, and represent their school.
-
-Imagine stepping forward to share something you are passionate about, meeting other talented students, and showing what you can accomplish through practice and determination. Every performance and every creation is a chance to express yourself and grow more confident in your abilities.
-
-Discover what makes you unique and give your talent the opportunity to shine!"
-            data-images="rfot.jpeg">
-                <img src="rfot.jpeg" alt="RFOT">
-                <div class="card-info">
-                    <h3>Regional Festival of Talents</h3>
-                    <p>Showcase your creativity, express your passion, and let your talents shine.</p>
-                </div>
-            </button>
-
-            <button type="button" class="competition-card"
-            data-title="International Computer and Information Literacy (ICIA)"
-            data-caption="The future is digital. Are you ready to explore it?"
-            data-description="International Computer and Information Literacy highlights the importance of computer knowledge, digital skills, and responsible information use. It encourages students to understand technology and develop the abilities needed to navigate an increasingly connected world.
-
-Imagine discovering how technology works, learning to use digital tools effectively, and strengthening your ability to find and evaluate information. These skills can help you explore ideas, solve problems, and prepare for opportunities in a world shaped by technology.
-
-Explore the digital world and discover what you can create with knowledge!"
-            data-images="icia.jpeg">
-                <img src="icia.jpeg" alt="ICIA">
-                <div class="card-info">
-                    <h3>ICIA</h3>
-                    <p>Build digital knowledge and explore the possibilities of technology.</p>
-                </div>
-            </button>
-
-            <button type="button" class="competition-card"
-            data-title="PAGSCI Journalists"
-            data-caption="We don't just witness stories. We tell them."
-            data-description="PAGSCI student journalists help share stories, document school activities, and keep the community informed. Through writing, photography, and documentation, they capture important moments and give students a voice.
-
-Imagine being the person behind the story, capturing meaningful moments, interviewing people, and sharing experiences that deserve to be remembered. Whether through words or photographs, every story gives you an opportunity to inform others and preserve the memories of the PAGSCI community.
-
-Pick up your pen, find your perspective, and become part of the stories that shape our school!"
-            data-images="journalist.jpeg">
-                <img src="journalist.jpeg" alt="PAGSCI Journalists">
-                <div class="card-info">
-                    <h3>PAGSCI Journalists</h3>
-                    <p>Capture school memories and share stories that deserve to be heard.</p>
-                </div>
-            </button>
-
-            <button type="button" class="competition-card"
-            data-title="ZPRAA"
-            data-caption="One school. Countless dreams. A spirit that never backs down."
-            data-description="ZPRAA provides student-athletes with an opportunity to represent their schools and showcase their dedication, discipline, and teamwork. It celebrates sportsmanship, perseverance, and the value of giving one's best.
-
-Imagine wearing your school colors, stepping onto the playing field, and representing a community that believes in your dedication. Every practice, every challenge, and every competition becomes an opportunity to grow as an athlete and as a teammate.
-
-Carry your school pride, embrace the challenge, and give your best as a PagScian athlete!"
-            data-images="zpraa.jpeg">
-                <img src="zpraa.jpeg" alt="ZPRAA">
-                <div class="card-info">
-                    <h3>ZPRAA</h3>
-                    <p>Represent your school through dedication, teamwork, and sportsmanship.</p>
+                    <h3>Research and Innovation</h3>
+                    <p>Turning curiosity into meaningful discoveries.</p>
                 </div>
             </button>
 
@@ -1228,211 +1160,201 @@ Carry your school pride, embrace the challenge, and give your best as a PagScian
     </div>
 
     <!-- SCHOOL CELEBRATIONS -->
-    <div class="event-category">
+    <div class="event-category" id="celebrations">
         <h3 class="category-title">SCHOOL CELEBRATIONS</h3>
+        <p class="section-subtitle">
+            Celebrating the people, traditions, and moments
+            that make the PAGSCI community special.
+        </p>
 
-        <div class="event-grid">
+        <div class="celebration-grid">
 
-            <button type="button" class="event-card"
-            data-title="Intramurals"
-            data-caption="Different colors. Different teams. One PAGSCI spirit."
-            data-description="Intramurals bring students together through sports, friendly competition, and teamwork. It gives everyone an opportunity to participate, support their teams, demonstrate sportsmanship, and celebrate school spirit.
-
-Imagine cheering alongside your classmates, representing your team, and sharing the excitement of every match. Whether you are competing on the court or supporting your friends from the sidelines, every moment becomes part of a celebration of unity and school pride.
-
-Choose your team, bring your energy, and be part of the excitement!"
-            data-images="intrams.jpeg">
-                <img src="intrams.jpeg" alt="Intramurals">
-                <div class="card-info">
-                    <h3>Intramurals</h3>
-                    <p>Experience friendly competition, teamwork, and unforgettable school memories.</p>
+            <div class="celebration-card">
+                <img src="tchrsday.jpg" alt="Teachers' Day celebration">
+                <div class="celebration-caption">
+                    <h3>Teachers' Day</h3>
+                    <p>A celebration of the educators who inspire,
+                    guide, and shape the minds of future generations.</p>
                 </div>
-            </button>
+            </div>
 
-            <button type="button" class="event-card"
-            data-title="Valentine's Day"
-            data-caption="A little kindness can make someone's day."
-            data-description="Valentine's Day at PAGSCI is an opportunity to celebrate friendship, appreciation, and meaningful connections. It brings moments of joy to the school community and reminds everyone of the importance of sharing kindness.
-
-Imagine exchanging thoughtful messages, appreciating the people around you, and creating simple but meaningful memories with your classmates and friends. Sometimes, the smallest gestures become the moments we remember most.
-
-Celebrate friendship, spread kindness, and make someone's school day a little brighter!"
-            data-images="valentines.jpeg">
-                <img src="valentines.jpeg" alt="Valentine's Day">
-                <div class="card-info">
-                    <h3>Valentine's Day</h3>
-                    <p>Celebrate friendship, appreciation, and the joy of sharing kindness.</p>
+            <div class="celebration-card">
+                <img src="tchrsday1.jpg" alt="Teachers' Day">
+                <div class="celebration-caption">
+                    <h3>Teachers' Day</h3>
+                    <p>Honoring the dedication, patience, and
+                    invaluable contributions of our teachers.</p>
                 </div>
-            </button>
+            </div>
 
+            <div class="celebration-card">
+                <img src="wika.jpg" alt="Buwan ng Wika">
+                <div class="celebration-caption">
+                    <h3>Buwan ng Wika</h3>
+                    <p>Pagpapahalaga sa sariling wika, kultura,
+                    at pagkakakilanlan ng bawat Pilipino.</p>
+                </div>
+            </div>
+
+            <div class="celebration-card">
+                <img src="dlc.jpg" alt="PAGSCI Drum Corps">
+                <div class="celebration-caption">
+                    <h3>PAGSCI Drum Corps</h3>
+                    <p>Showcasing discipline, rhythm, teamwork,
+                    and the pride of the PAGSCI community.</p>
+                </div>
+            </div>
+
+            <div class="celebration-card">
+                <img src="Ms.jpg" alt="Mr. and Ms. PAGSCI Pageant">
+                <div class="celebration-caption">
+                    <h3>Mr. and Ms. PAGSCI</h3>
+                    <p>A celebration of confidence, talent,
+                    personality, and student representation.</p>
+                </div>
+            </div>
+
+            <div class="celebration-card">
+                <img src="women.jpg" alt="Women's Day celebration">
+                <div class="celebration-caption">
+                    <h3>Women's Day</h3>
+                    <p>Recognizing the strength, achievements,
+                    and contributions of women everywhere.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- OUR TEACHERS - SEPARATE SECTION -->
+<section id="teachers" style="background:#dff0ff;">
+    <div class="content-box">
+        <h2 class="section-title">THE TEACHERS OF PAGSCI</h2>
+        <p class="section-subtitle">
+            Behind every lesson and every achievement are educators
+            who guide, encourage, and inspire.
+        </p>
+
+        <div class="photo-gallery">
+            <div class="celebration-card">
+                <img src="Teachers.jpg" alt="The teachers of PAGSCI">
+                <div class="celebration-caption">
+                    <h3>THE TEACHERS OF PAGSCI</h3>
+                    <p>
+                        The people behind every lesson, every milestone,
+                        and every growing mind. Their dedication,
+                        guidance, and commitment help shape the
+                        future of every PagScian.
+                    </p>
+                </div>
+            </div>
         </div>
     </div>
 </section>
 
 <!-- UNIFORM -->
-<section id="uniform" style="background:#dff0ff;">
-    <h2 class="section-title">THE PAGSCI UNIFORM</h2>
-    <p class="section-subtitle">
-        More than a uniform, a symbol of belonging and pride.
-        Discover the uniforms worn by the PAGSCI community.
-    </p>
+<section id="uniform">
+    <div class="content-box">
+        <h2 class="section-title">PAGSCI UNIFORM</h2>
+        <p class="section-subtitle">
+            A representation of identity, discipline, and belonging.
+        </p>
 
-    <div class="uniform-grid">
+        <div class="uniform-grid">
 
-        <div class="uniform-item">
-            <img src="juniorg.jpeg" alt="Junior Girls Uniform">
-            <h3>Junior Girls</h3>
+            <div class="uniform-item">
+                <img src="uniform1.jpeg" alt="PAGSCI uniform">
+                <h3>School Uniform</h3>
+            </div>
+
+            <div class="uniform-item">
+                <img src="uniform2.jpeg" alt="PAGSCI uniform">
+                <h3>School Attire</h3>
+            </div>
+
         </div>
-
-        <div class="uniform-item">
-            <img src="juniorb.jpeg" alt="Junior Boys Uniform">
-            <h3>Junior Boys</h3>
-        </div>
-
-        <div class="uniform-item">
-            <img src="seniorg.jpeg" alt="Senior Girls Uniform">
-            <h3>Senior Girls</h3>
-        </div>
-
-        <div class="uniform-item">
-            <img src="seniorb.jpeg" alt="Senior Boys Uniform">
-            <h3>Senior Boys</h3>
-        </div>
-
-        <div class="uniform-item">
-            <img src="pe.jpeg" alt="PE Uniform">
-            <h3>PE Uniform</h3>
-        </div>
-
     </div>
 </section>
 
 <!-- CLEAN CLASSROOM -->
-<section id="clean">
-    <h2 class="section-title">CLEAN CLASSROOM</h2>
-    <p class="section-subtitle">
-        A brighter learning environment begins with responsible hands.
-    </p>
-
+<section id="clean" style="background:#dff0ff;">
     <div class="content-box">
-        <p>
-            Imagine entering a classroom that is clean, organized,
-            and welcoming — a space where everyone can focus,
-            participate, and enjoy learning. Maintaining this
-            environment is a shared responsibility that begins
-            with simple everyday actions.
+        <h2 class="section-title">CLEAN CLASSROOM</h2>
+        <p class="section-subtitle">
+            A clean environment creates a better space for learning.
         </p>
 
         <p>
-            Through proper waste disposal, organization, and
-            cooperation, students help create a comfortable
-            place for learning. More than keeping our surroundings
-            tidy, caring for our classrooms reflects discipline,
-            responsibility, and respect for the school community.
+            Maintaining a clean and organized classroom is a shared
+            responsibility. Through cooperation, discipline, and
+            proper waste management, students help create a
+            comfortable and productive learning environment.
         </p>
 
-        <p>
-            Every effort counts. Take pride in your surroundings
-            and help make PAGSCI a better place for everyone.
-        </p>
-    </div>
-
-    <div class="clean-gallery">
-        <img src="clean1.jpeg" alt="Clean Classroom">
-        <img src="clean2.jpeg" alt="Classroom Cleanliness">
-        <img src="clean3.jpeg" alt="Organized Classroom">
+        <div class="clean-gallery">
+            <img src="clean1.jpeg" alt="Clean classroom">
+            <img src="clean2.jpeg" alt="Classroom cleanliness">
+            <img src="clean3.jpeg" alt="Organized classroom">
+        </div>
     </div>
 </section>
-
-<!-- DONATION DRIVE -->
-<section id="donation" style="background:#dff0ff;">
-    <h2 class="section-title">PAGSCI DONATION DRIVE</h2>
-    <p class="section-subtitle">
-        A little kindness can reach further than we imagine.
-    </p>
-
-    <div class="donation-box">
-        <p>
-            The PAGSCI Donation Drive is an initiative that brings
-            the school community together to extend help and support
-            to people beyond its walls. Through generosity,
-            cooperation, and compassion, this activity reminds
-            us that caring for others is an important part
-            of being a responsible member of society.
+    <!-- DONATION DRIVE -->
+<section id="donation">
+    <div class="content-box">
+        <h2 class="section-title">DONATION DRIVE</h2>
+        <p class="section-subtitle">
+            Small acts of kindness can create meaningful change.
         </p>
 
-        <p>
-            Imagine being part of an effort where even a simple
-            contribution can bring comfort and encouragement
-            to someone in need. Every helping hand matters,
-            and every act of kindness shows what a community
-            can accomplish when people come together.
-        </p>
+        <div class="donation-box">
+            <h3>BE PART OF SOMETHING MEANINGFUL</h3>
 
-        <p>
-            Be part of something meaningful. Share what you can,
-            lend a helping hand, and discover the difference
-            that compassion can make.
-        </p>
+            <p>
+                A community becomes stronger when people come together
+                to help one another. Through donations and acts of
+                generosity, we can extend support to those who need it
+                and make a positive difference in the lives of others.
+            </p>
 
-        <img src="donate.jpeg" alt="PAGSCI Donation Drive">
-        <img src="donate1.jpeg" alt="PAGSCI Community Outreach">
+            <p>
+                Every contribution, no matter how big or small,
+                is an opportunity to share kindness and compassion.
+            </p>
+
+            <img src="donation.jpeg" alt="PAGSCI Donation Drive">
+        </div>
     </div>
 </section>
 
 <!-- ADMISSION -->
-<section id="admission">
+<section id="admission" style="background:#dff0ff;">
     <div class="content-box">
-        <h2 class="section-title">BECOME A PAGSCIAN!</h2>
+        <h2 class="section-title">BE A PAGSCIAN!</h2>
         <p class="section-subtitle">
-            Your next big adventure starts with one decision.
+            Your next chapter of discovery starts here.
         </p>
 
         <p>
-            What if the next few years could become some of
-            the most meaningful years of your life?
+            Are you ready to explore, learn, and challenge yourself?
+            Pagadian City Science High School welcomes aspiring
+            learners who are eager to discover their potential and
+            become part of a community that values knowledge,
+            innovation, and excellence.
         </p>
 
         <p>
-            What if you could discover interests you never
-            knew you had, develop talents you never thought
-            you could pursue, meet people who inspire you,
-            and experience opportunities that challenge
-            you to become better?
+            Take the first step toward new opportunities,
+            meaningful experiences, and a future filled with
+            possibilities.
         </p>
 
-        <p>
-            At Pagadian City Science High School, a new
-            chapter awaits aspiring learners who are ready
-            to embrace curiosity, explore possibilities,
-            and pursue excellence.
-        </p>
-
-        <p>
-            Your journey is not limited to the lessons
-            you learn. It is also shaped by the challenges
-            you overcome, the friendships you build,
-            the experiences you collect, and the dreams
-            you continue to pursue.
-        </p>
-
-        <p>
-            You have a future waiting to be written.
-            Give yourself the opportunity to begin
-            that story here.
-        </p>
-
-        <p>
-            <strong>Don't just watch the PAGSCI story unfold.
-            Become part of it.</strong>
-        </p>
-
-        <a class="main-button" href="YOUR_REGISTRATION_LINK_HERE">
-            TAKE ENTRANCE EXAM NOW
-        </a>
-
-        <a class="main-button" href="YOUR_REGISTRATION_LINK_HERE">
-            BE A PAGSCIAN
+        <a class="main-button"
+           href="https://www.facebook.com/share/1BwybTobnR/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Visit PAGSCI Facebook
         </a>
     </div>
 </section>
@@ -1440,130 +1362,113 @@ Celebrate friendship, spread kindness, and make someone's school day a little br
 <!-- FOOTER -->
 <footer>
     <h3>PAGADIAN CITY SCIENCE HIGH SCHOOL</h3>
-    <p>WHERE CURIOSITY BEGINS AND POSSIBILITIES NEVER END.</p>
     <p>BLEED BLUE. TRUE AND THROUGH AND THROUGH.</p>
-    <p>Made with pride for the PAGSCI community.</p>
 
-    <!-- FACEBOOK SECTION -->
     <div class="facebook-section">
-
         <div class="facebook-icon">f</div>
 
-        <p class="facebook-label">CONNECT WITH US</p>
+        <p class="facebook-label">STAY CONNECTED</p>
 
-        <h3>STAY CONNECTED WITH PAGSCI!</h3>
+        <h3>FOLLOW PAGSCI</h3>
 
         <p class="facebook-description">
-            Want to keep up with the latest school announcements,
-            exciting activities, student achievements, and memorable
-            moments? Visit our official Facebook page and stay updated
-            with everything happening in the PAGSCI community.
-            Be part of our growing community and never miss a moment!
+            Stay updated with the latest announcements, school
+            activities, achievements, and memorable moments
+            from the PAGSCI community.
         </p>
 
         <a class="facebook-button"
            href="https://www.facebook.com/share/1BwybTobnR/"
            target="_blank"
            rel="noopener noreferrer">
-            Visit Our Facebook Page
-            <span aria-hidden="true">→</span>
+            f &nbsp; Visit our Facebook Page
         </a>
-
     </div>
 
     <p class="footer-credit">
-        © 2026 PAGSCI | All Rights Reserved
+        © 2026 Pagadian City Science High School. All rights reserved.
     </p>
 </footer>
 
 <!-- EVENT POPUP -->
 <div class="modal" id="eventModal" aria-hidden="true">
     <div class="modal-content" role="dialog" aria-modal="true"
-         aria-labelledby="eventTitle">
+         aria-labelledby="modalTitle">
 
-        <button type="button" class="close-modal" id="closeModal"
+        <button class="close-modal" id="closeModal"
                 aria-label="Close popup">&times;</button>
 
-        <h2 id="eventTitle"></h2>
-        <p class="modal-caption" id="eventCaption"></p>
-        <p class="modal-description" id="eventDescription"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-caption" id="modalCaption"></p>
+        <p class="modal-description" id="modalDescription"></p>
 
-        <div class="modal-gallery" id="eventGallery"></div>
+        <div class="modal-gallery" id="modalGallery"></div>
     </div>
 </div>
 
+<!-- JAVASCRIPT -->
 <script>
-document.addEventListener("DOMContentLoaded", function () {
+const modal = document.getElementById("eventModal");
+const closeModalButton = document.getElementById("closeModal");
 
-    const modal = document.getElementById("eventModal");
-    const modalTitle = document.getElementById("eventTitle");
-    const modalCaption = document.getElementById("eventCaption");
-    const modalDescription = document.getElementById("eventDescription");
-    const modalGallery = document.getElementById("eventGallery");
-    const closeButton = document.getElementById("closeModal");
+const modalTitle = document.getElementById("modalTitle");
+const modalCaption = document.getElementById("modalCaption");
+const modalDescription = document.getElementById("modalDescription");
+const modalGallery = document.getElementById("modalGallery");
 
-    const cards = document.querySelectorAll(
-        ".event-card, .competition-card"
-    );
+const eventCards = document.querySelectorAll(
+    ".event-card, .competition-card"
+);
 
-    function openEvent(card) {
-        modalTitle.textContent = card.dataset.title || "PAGSCI Event";
-        modalCaption.textContent = card.dataset.caption || "";
-        modalDescription.textContent = card.dataset.description || "";
+eventCards.forEach(card => {
+    card.addEventListener("click", () => {
+
+        const title = card.dataset.title || "";
+        const caption = card.dataset.caption || "";
+        const description = card.dataset.description || "";
+        const images = card.dataset.images || "";
+
+        modalTitle.textContent = title;
+        modalCaption.textContent = caption;
+        modalDescription.textContent = description;
 
         modalGallery.innerHTML = "";
 
-        const images = (card.dataset.images || "")
-            .split(",")
-            .map(function (image) {
-                return image.trim();
-            })
-            .filter(Boolean);
+        images.split(",").forEach(filename => {
+            const imageName = filename.trim();
 
-        images.forEach(function (imageName) {
-            const img = document.createElement("img");
-            img.src = imageName;
-            img.alt = card.dataset.title || "Event photo";
-
-            img.onerror = function () {
-                this.style.display = "none";
-            };
-
-            modalGallery.appendChild(img);
+            if (imageName) {
+                const img = document.createElement("img");
+                img.src = imageName;
+                img.alt = title;
+                modalGallery.appendChild(img);
+            }
         });
 
         modal.classList.add("show");
         modal.setAttribute("aria-hidden", "false");
         document.body.style.overflow = "hidden";
-        closeButton.focus();
+    });
+});
+
+function closeEventModal() {
+    modal.classList.remove("show");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+}
+
+closeModalButton.addEventListener("click", closeEventModal);
+
+modal.addEventListener("click", event => {
+    if (event.target === modal) {
+        closeEventModal();
     }
+});
 
-    function closeEvent() {
-        modal.classList.remove("show");
-        modal.setAttribute("aria-hidden", "true");
-        document.body.style.overflow = "";
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && modal.classList.contains("show")) {
+        closeEventModal();
     }
-
-    cards.forEach(function (card) {
-        card.addEventListener("click", function () {
-            openEvent(card);
-        });
-    });
-
-    closeButton.addEventListener("click", closeEvent);
-
-    modal.addEventListener("click", function (event) {
-        if (event.target === modal) {
-            closeEvent();
-        }
-    });
-
-    document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape" && modal.classList.contains("show")) {
-            closeEvent();
-        }
-    });
-
 });
 </script>
 
