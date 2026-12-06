@@ -1,4 +1,4 @@
-Gtml
+
 
 
 <!DOCTYPE html>
@@ -257,6 +257,115 @@ section {
 
 .competition-card .card-info {
     background: linear-gradient(135deg, #ffffff, #e7f4ff);
+}
+
+/* LARGE TEACHERS FEATURE */
+.teachers-category {
+    margin-top: 55px;
+}
+
+.teachers-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.teachers-heading .category-title {
+    display: inline-block;
+    border-left: none;
+    border-bottom: 3px solid #55a9e8;
+    padding: 0 0 10px;
+    margin-bottom: 10px;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.teachers-heading p {
+    color: #52789f;
+    font-size: 14px;
+}
+
+.teacher-feature-card {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    min-height: 390px;
+    background: linear-gradient(135deg, #0c3265, #1765a5);
+    border: 2px solid #a9d8ff;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(12, 50, 101, .22);
+    text-align: left;
+    transition: transform .3s, box-shadow .3s;
+}
+
+.teacher-feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 32px rgba(12, 50, 101, .28);
+}
+
+.teacher-feature-card img {
+    width: 100%;
+    height: 100%;
+    min-height: 390px;
+    object-fit: cover;
+    display: block;
+}
+
+.teacher-feature-info {
+    padding: 38px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    background:
+        radial-gradient(circle at top right, rgba(130, 202, 255, .2), transparent 45%),
+        linear-gradient(145deg, #124b85, #08294f);
+}
+
+.teacher-feature-label {
+    display: inline-block;
+    align-self: flex-start;
+    color: #d5edff;
+    background: rgba(255, 255, 255, .13);
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 30px;
+    padding: 7px 13px;
+    margin-bottom: 18px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.teacher-feature-info h3 {
+    color: white;
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.teacher-feature-info .teacher-feature-caption {
+    color: #9bd5ff;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.teacher-feature-info .teacher-feature-description {
+    color: #e3f2ff;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.teacher-feature-link {
+    align-self: flex-start;
+    color: #0c3265;
+    background: #d8edff;
+    border-radius: 25px;
+    padding: 10px 18px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
 /* CLEAN CLASSROOM */
@@ -689,6 +798,35 @@ footer p {
         font-size: 12px;
     }
 
+    .teacher-feature-card {
+        grid-template-columns: 1fr;
+    }
+
+    .teacher-feature-card img {
+        height: 250px;
+        min-height: 250px;
+    }
+
+    .teacher-feature-info {
+        padding: 27px 22px;
+    }
+
+    .teacher-feature-info h3 {
+        font-size: 25px;
+    }
+
+    .teacher-feature-info .teacher-feature-caption {
+        font-size: 14px;
+    }
+
+    .teacher-feature-info .teacher-feature-description {
+        font-size: 13px;
+    }
+
+    .teachers-heading .category-title {
+        font-size: 22px;
+    }
+
     .modal-content {
         padding: 18px;
     }
@@ -1033,8 +1171,8 @@ Don't just watch others make a difference. Find your confidence, discover your c
 Imagine exploring the mysteries beyond our planet, taking on creative challenges, working with fellow curious minds, and experiencing the excitement of learning through discovery. The curiosity you bring to one activity might be the beginning of a lifelong passion for science and exploration.
 
 Dream beyond the stars. Your next great discovery could begin here!"
-            data-images="steam.jpg">
-                <img src="steam.jpg" alt="STEAM Camp">
+            data-images="steam.JPG">
+                <img src="steam.JPG" alt="STEAM Camp">
                 <div class="card-info">
                     <h3>STEAM Camp: Astronaut</h3>
                     <p>Explore science, creativity, and the wonders of space through exciting activities.</p>
@@ -1276,8 +1414,8 @@ Celebrate friendship, spread kindness, and make someone's school day a little br
 Behind every lesson is a teacher who takes the time to explain, guide, and believe in the potential of their students. Through their commitment and care, they make a lasting difference not only inside the classroom but also in the lives of the people they teach.
 
 To every teacher who continues to inspire, guide, and make learning meaningful, this celebration is for you. Thank you for everything!"
-            data-images="tchrsday.jpg,tchrsday1.jpg">
-                <img src="tchrsday.jpg" alt="Teachers Day">
+            data-images="tchrsday.JPG,tchrsday1.JPG">
+                <img src="tchrsday.JPG" alt="Teachers Day">
                 <div class="card-info">
                     <h3>Teachers' Day</h3>
                     <p>A celebration of the dedication, guidance, and hard work of our beloved educators.</p>
@@ -1293,8 +1431,8 @@ To every teacher who continues to inspire, guide, and make learning meaningful, 
 Through meaningful activities and cultural presentations, students are given opportunities to express their appreciation for Filipino traditions, literature, and heritage. It is a celebration of the words that bring communities together and the stories that continue to shape who we are.
 
 Let us take pride in our language, honor our roots, and keep our culture alive for generations to come!"
-            data-images="wika.jpg">
-                <img src="wika.jpg" alt="Buwan ng Wika">
+            data-images="wika.JPG">
+                <img src="wika.JPG" alt="Buwan ng Wika">
                 <div class="card-info">
                     <h3>Buwan ng Wika</h3>
                     <p>Celebrate Filipino language, culture, heritage, and the identity we proudly share.</p>
@@ -1310,8 +1448,8 @@ Let us take pride in our language, honor our roots, and keep our culture alive f
 Behind every performance are hours of practice, patience, and cooperation. Each member plays an important role, proving that a strong performance is built not only on individual skill but also on unity and commitment.
 
 With every beat, the PAGSCI Drum Corps carries the energy and pride of the school community. Let the rhythm speak and let the blue spirit be heard!"
-            data-images="dlc.jpg">
-                <img src="dlc.jpg" alt="PAGSCI Drum Corps">
+            data-images="dlc.JPG">
+                <img src="dlc.JPG" alt="PAGSCI Drum Corps">
                 <div class="card-info">
                     <h3>PAGSCI Drum Corps</h3>
                     <p>Feel the rhythm and celebrate the teamwork, discipline, and spirit behind every performance.</p>
@@ -1327,8 +1465,8 @@ With every beat, the PAGSCI Drum Corps carries the energy and pride of the schoo
 More than the spotlight and the stage, the experience encourages students to build confidence, embrace their individuality, and appreciate the importance of character, preparation, and self-expression. Every participant brings something different, making the celebration a showcase of talent and personality.
 
 Step into the spotlight, celebrate your individuality, and let your confidence shine!"
-            data-images="Ms.jpg">
-                <img src="Ms.jpg" alt="Mr and Ms PAGSCI Pageant">
+            data-images="Ms.JPG">
+                <img src="Ms.JPG" alt="Mr and Ms PAGSCI Pageant">
                 <div class="card-info">
                     <h3>Mr. and Ms. PAGSCI Pageant</h3>
                     <p>A showcase of confidence, talent, personality, and school pride.</p>
@@ -1344,8 +1482,8 @@ Step into the spotlight, celebrate your individuality, and let your confidence s
 Every woman has a story worth recognizing and a voice that deserves to be heard. Through this celebration, we are reminded of the importance of respect, equal opportunities, and creating a community where everyone is encouraged to reach their full potential.
 
 Let us celebrate the women who inspire us, recognize their contributions, and continue supporting a future filled with respect and opportunity!"
-            data-images="women.jpg">
-                <img src="women.jpg" alt="Women's Celebration">
+            data-images="women.JPG">
+                <img src="women.JPG" alt="Women's Celebration">
                 <div class="card-info">
                     <h3>Women's Celebration</h3>
                     <p>Recognize the achievements, contributions, and inspiring stories of women.</p>
@@ -1355,30 +1493,61 @@ Let us celebrate the women who inspire us, recognize their contributions, and co
         </div>
     </div>
 
-    <!-- TEACHERS -->
-    <div class="event-category">
-        <h3 class="category-title">TEACHERS</h3>
+    <!-- TEACHERS OF PAGSCI - SPECIAL FEATURE -->
+    <div class="event-category teachers-category">
+
+        <div class="teachers-heading">
+            <h3 class="category-title">TEACHERS OF PAGSCI</h3>
+            <p>
+                Recognizing the people who make every lesson,
+                achievement, and school memory possible.
+            </p>
+        </div>
 
         <div class="event-grid">
 
-            <button type="button" class="event-card"
-            data-title="The Teachers of PAGSCI"
-            data-caption="The teachers of PAGSCI: guiding minds, inspiring futures."
-            data-description="Behind every lesson, achievement, and new discovery are the teachers who dedicate their time and effort to guiding the PAGSCI community. They share their knowledge, encourage curiosity, and help students recognize their abilities as they continue learning and growing.
+            <button type="button"
+                    class="event-card teacher-feature-card"
+                    data-title="The Teachers of PAGSCI"
+                    data-caption="The people behind every lesson, achievement, and inspiring journey."
+                    data-description="Behind every lesson, achievement, and new discovery are the teachers who dedicate their time and effort to guiding the PAGSCI community. They share their knowledge, encourage curiosity, and help students recognize their abilities as they continue learning and growing.
 
 Their work goes beyond the classroom. Through their patience, guidance, and commitment, they help create an environment where students are encouraged to ask questions, overcome challenges, and pursue their goals. Every lesson they share becomes part of the experiences that shape the next generation.
 
 To the teachers who continue to guide, support, and inspire every PagScian, thank you for being an important part of our journey."
-            data-images="Teachers.jpg">
-                <img src="Teachers.jpg" alt="The Teachers of PAGSCI">
-                <div class="card-info">
+                    data-images="Teachers.JPG">
+
+                <img src="Teachers.JPG" alt="The Teachers of PAGSCI">
+
+                <div class="teacher-feature-info">
+                    <span class="teacher-feature-label">
+                        THE HEART OF OUR SCHOOL
+                    </span>
+
                     <h3>The Teachers of PAGSCI</h3>
-                    <p>Honoring the educators whose dedication and guidance help shape the PAGSCI community.</p>
+
+                    <p class="teacher-feature-caption">
+                        Guiding minds. Inspiring futures.
+                    </p>
+
+                    <p class="teacher-feature-description">
+                        Behind every PagScian's journey are educators
+                        who share their knowledge, offer guidance,
+                        and inspire students to keep learning.
+                        This space is dedicated to recognizing
+                        their hard work and the difference they make.
+                    </p>
+
+                    <span class="teacher-feature-link">
+                        DISCOVER THEIR STORY →
+                    </span>
                 </div>
+
             </button>
 
         </div>
     </div>
+
 </section>
 
 <!-- UNIFORM -->
