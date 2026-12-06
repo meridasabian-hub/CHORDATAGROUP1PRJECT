@@ -57,14 +57,16 @@ header {
 
 /* LOGO */
 .logo-container {
-    width: 125px;
-    height: 125px;
+    width: 140px;
+    height: 140px;
     border-radius: 50%;
     overflow: hidden;
     flex-shrink: 0;
-    margin-bottom: 12px;
+    margin: 0 auto 15px;
+    padding: 9px;
     background: white;
-    border: 3px solid white;
+    border: 4px solid white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .25);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -76,7 +78,6 @@ header {
     display: block;
     object-fit: contain;
     object-position: center;
-    border-radius: 50%;
     background: white;
 }
 
@@ -415,7 +416,7 @@ footer {
     background: #0c3265;
     color: white;
     text-align: center;
-    padding: 30px 15px;
+    padding: 35px 15px;
 }
 
 footer h3 {
@@ -426,6 +427,90 @@ footer h3 {
 footer p {
     font-size: 13px;
     margin: 5px;
+}
+
+/* FACEBOOK SECTION */
+.facebook-section {
+    max-width: 760px;
+    margin: 30px auto 22px;
+    padding: 30px 22px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #164b83, #2478b8);
+    border: 1px solid rgba(255, 255, 255, .2);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .18);
+    text-align: center;
+}
+
+.facebook-icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 13px;
+    border-radius: 50%;
+    background: white;
+    color: #1763a5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 29px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+
+.facebook-section .facebook-label {
+    color: #b9ddff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 7px;
+}
+
+.facebook-section h3 {
+    color: white;
+    font-size: 22px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.facebook-section .facebook-description {
+    color: #e5f3ff;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 570px;
+    margin: 0 auto 22px;
+}
+
+.facebook-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    background: white;
+    color: #14549a;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 13px 24px;
+    border-radius: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+    transition: .3s ease;
+}
+
+.facebook-button:hover {
+    background: #dceeff;
+    color: #0c3265;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 16px rgba(0, 0, 0, .18);
+}
+
+.facebook-button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
+
+.footer-credit {
+    color: #c9e3fa;
+    font-size: 12px;
+    margin-top: 20px;
 }
 
 /* CORE VALUES INSIDE WHY PAGSCI */
@@ -570,8 +655,9 @@ footer p {
     }
 
     .logo-container {
-        width: 110px;
-        height: 110px;
+        width: 120px;
+        height: 120px;
+        padding: 8px;
     }
 
     section {
@@ -626,6 +712,24 @@ footer p {
     .why-core-heading h2 {
         font-size: 22px;
     }
+
+    .facebook-section {
+        padding: 25px 16px;
+        margin-top: 25px;
+    }
+
+    .facebook-section h3 {
+        font-size: 19px;
+    }
+
+    .facebook-section .facebook-description {
+        font-size: 13px;
+    }
+
+    .facebook-button {
+        width: 100%;
+        max-width: 260px;
+    }
 }
 </style>
 </head>
@@ -660,7 +764,7 @@ footer p {
     <a href="#clean">Clean Classroom</a>
     <a href="#donation">Donation Drive</a>
     <a href="#admission">Admission</a>
-    <a href="https://www.facebook.com/share/1BwybTobnR/" target="_blank">Facebook</a>
+    <a href="https://www.facebook.com/share/1BwybTobnR/" target="_blank" rel="noopener noreferrer">Facebook</a>
 </nav>
 
 <!-- ABOUT -->
@@ -1339,15 +1443,36 @@ Celebrate friendship, spread kindness, and make someone's school day a little br
     <p>WHERE CURIOSITY BEGINS AND POSSIBILITIES NEVER END.</p>
     <p>BLEED BLUE. TRUE AND THROUGH AND THROUGH.</p>
     <p>Made with pride for the PAGSCI community.</p>
-    <p>© 2026 PAGSCI | All Rights Reserved</p>
 
-    <p style="margin-top: 15px;">
-        <a href="https://www.facebook.com/share/1BwybTobnR/"
+    <!-- FACEBOOK SECTION -->
+    <div class="facebook-section">
+
+        <div class="facebook-icon">f</div>
+
+        <p class="facebook-label">CONNECT WITH US</p>
+
+        <h3>STAY CONNECTED WITH PAGSCI!</h3>
+
+        <p class="facebook-description">
+            Want to keep up with the latest school announcements,
+            exciting activities, student achievements, and memorable
+            moments? Visit our official Facebook page and stay updated
+            with everything happening in the PAGSCI community.
+            Be part of our growing community and never miss a moment!
+        </p>
+
+        <a class="facebook-button"
+           href="https://www.facebook.com/share/1BwybTobnR/"
            target="_blank"
-           rel="noopener noreferrer"
-           style="color: white; text-decoration: underline; font-weight: bold;">
-            Tap here to visit our Facebook page!
+           rel="noopener noreferrer">
+            Visit Our Facebook Page
+            <span aria-hidden="true">→</span>
         </a>
+
+    </div>
+
+    <p class="footer-credit">
+        © 2026 PAGSCI | All Rights Reserved
     </p>
 </footer>
 
